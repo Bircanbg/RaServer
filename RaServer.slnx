@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/portal/">
+    <Project Path="RiskAlgo.Portal.Application/RiskAlgo.Portal.Application.csproj" />
+    <Project Path="RiskAlgo.Portal.Contracts/RiskAlgo.Portal.Contracts.csproj" />
+    <Project Path="RiskAlgo.Portal.Domain/RiskAlgo.Portal.Domain.csproj" />
+    <Project Path="RiskAlgo.Portal.Infrastructure/RiskAlgo.Portal.Infrastructure.csproj" />
+    <Project Path="RiskAlgo.Portal.WebApi/RiskAlgo.Portal.WebApi.csproj" />
+  </Folder>
+  <Folder Name="/src/shared/">
+    <Project Path="RiskAlgo.SharedKernel/RiskAlgo.SharedKernel.csproj" />
+  </Folder>
+</Solution>

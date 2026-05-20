@@ -1,0 +1,6 @@
+@RiskAlgo.WebApi_HostAddress = http://localhost:5069
+
+GET {{RiskAlgo.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
